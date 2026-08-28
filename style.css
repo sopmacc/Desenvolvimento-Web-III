@@ -1,0 +1,17 @@
+h1{
+    font-family: 'Courier New', Courier, monospace;
+    color: blueviolet;
+    font-size: large;
+    font-style: italic;
+}
+
+.container{
+    text-align: center;
+    border: 50px;
+    border-color:blueviolet;
+    width: 70%;
+    margin: auto;
+    background-color: silver;
+    padding: 20px;
+    border-radius: 10px;
+}
